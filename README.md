@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://myportfolio-gamma-orpin-47.vercel.app/"><img src="./assets/profile-banner.svg" alt="Davinder Singh, Cybersecurity Analyst" width="100%"></a>
+<a href="https://myportfolio-gamma-orpin-47.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.svg"><img src="./assets/profile-banner.svg" alt="Davinder Singh, Cybersecurity Analyst" width="100%"></picture></a>
 
 **Cybersecurity Analyst at NOVEM CONTROLS · CSE Student at TIET**
 
@@ -25,14 +25,18 @@ Amloh, Fatehgarh Sahib, India · Open to opportunities
 
 I work in cybersecurity and security operations while studying Computer Science and Engineering at TIET. My interests include network traffic analysis, threat intelligence, OSINT, and defensive monitoring. I also build web applications and embedded prototypes involving robotics, sensors, and automation, and explore applied AI and defence technology.
 
+<img src="./assets/section-divider.svg" width="100%" alt="">
+
 ## Featured work
 
-| Project | Highlights | Link |
-| --- | --- | --- |
-| **Cloud-Based Attendance System** | QR-based check-ins and real-time attendance updates | [Open project](https://thedavinder01.github.io/Cloud-Base-Attence-System/) |
-| **RustScan-Based Network Port Scanner** | Python and RustScan for authorized network audits | [Open project](https://thedavinder01.github.io/RUSTSCAN-BASED-NETWORK-PORT-SCANNER/) |
-| **Broadcast Network System** | Centralized messages and files. JavaScript, Node.js, MongoDB | [Discuss project](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact) |
-| **Fire Fighting Robot** | Arduino Mega, sensors, motors, and relay-controlled pump | [Discuss project](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact) |
+<p align="center">
+  <a href="https://thedavinder01.github.io/Cloud-Base-Attence-System/"><img width="48%" src="./assets/project-attendance.svg" alt="Cloud Attendance · QR check-ins · Real-time updates · open project"></a>
+  <a href="https://thedavinder01.github.io/RUSTSCAN-BASED-NETWORK-PORT-SCANNER/"><img width="48%" src="./assets/project-network-audit.svg" alt="Network Port Scanner · Python · RustScan · Network auditing · open project"></a>
+  <a href="https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact"><img width="48%" src="./assets/project-broadcast.svg" alt="Broadcast Network · Node.js · MongoDB · Messaging · discuss project"></a>
+  <a href="https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact"><img width="48%" src="./assets/project-robotics.svg" alt="Fire Fighting Robot · Arduino Mega · Sensors · Pump · discuss project"></a>
+</p>
+
+[Cloud Attendance demo](https://thedavinder01.github.io/Cloud-Base-Attence-System/) · [Network Port Scanner project](https://thedavinder01.github.io/RUSTSCAN-BASED-NETWORK-PORT-SCANNER/) · [Discuss Broadcast Network or Fire Fighting Robot](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact)
 
 <details>
 <summary>Browse all 10 portfolio projects</summary>
@@ -66,12 +70,43 @@ I work in cybersecurity and security operations while studying Computer Science 
 
 ## Technical toolkit
 
+**Security**
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) ![Splunk](https://img.shields.io/badge/Splunk-222222?style=flat-square&logo=splunk&logoColor=white) ![OpenCTI](https://img.shields.io/badge/OpenCTI-3B4766?style=flat-square) ![RustScan](https://img.shields.io/badge/RustScan-963A25?style=flat-square&logo=rust&logoColor=white)
+
+**Python and AI**
+
+![Python](https://img.shields.io/badge/Python-326E9A?style=flat-square&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-4258A1?style=flat-square&logo=opencv&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-314F71?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-40356D?style=flat-square&logo=pandas&logoColor=white)
+
+**Embedded and web**
+
+![Arduino](https://img.shields.io/badge/Arduino-007C85?style=flat-square&logo=arduino&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-A93332?style=flat-square&logo=espressif&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-347645?style=flat-square&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-246A54?style=flat-square&logo=mongodb&logoColor=white)
+
+
 | Area | Tools and topics |
 | --- | --- |
 | Cybersecurity | Wireshark, Splunk, OpenCTI, Shodan, AbuseIPDB, OSINT, threat intelligence, network security |
 | AI and Python | Python, machine learning, deep learning, generative AI, OpenCV, NumPy, Pandas |
 | Embedded and IoT | C, Embedded C, Arduino, ESP32, sensors, IoT, VLSI, Verilog |
 | Web development | HTML5, CSS3, JavaScript, Node.js, MongoDB, Git, GitHub |
+
+## Hardware spotlight
+
+**Fire Fighting Robot** · An Arduino Mega coordinates sensing, movement, and the water pump for a fire-response demonstration.
+
+```text
+Ultrasonic · IR · Smoke sensors
+             |
+        Arduino Mega
+          /       \
+ Motor driver    Relay
+       |           |
+   DC motors    Water pump
+```
+
+[Portfolio product page](https://myportfolio-gamma-orpin-47.vercel.app/product.html) · [Discuss the build](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact)
+
+<img src="./assets/section-divider.svg" width="100%" alt="">
 
 ## GitHub activity
 
