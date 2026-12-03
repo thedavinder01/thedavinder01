@@ -1,10 +1,10 @@
 <div align="center">
 
-# Davinder Singh
+<a href="https://myportfolio-gamma-orpin-47.vercel.app/"><img src="./assets/profile-banner.svg" alt="Davinder Singh, Cybersecurity Analyst" width="100%"></a>
 
 **Cybersecurity Analyst at NOVEM CONTROLS · CSE Student at TIET**
 
-Security Operations · Software Development · Embedded Systems · Robotics
+I build web applications and embedded prototypes, and work in defensive security.
 
 Amloh, Fatehgarh Sahib, India · Open to opportunities
 
@@ -19,11 +19,25 @@ Amloh, Fatehgarh Sahib, India · Open to opportunities
 
 </div>
 
+[Featured work](#featured-work) · [Technical toolkit](#technical-toolkit) · [GitHub activity](#github-activity) · [Portfolio directory](#explore-the-portfolio)
+
 ## About
 
 I work in cybersecurity and security operations while studying Computer Science and Engineering at TIET. My interests include network traffic analysis, threat intelligence, OSINT, and defensive monitoring. I also build web applications and embedded prototypes involving robotics, sensors, and automation, and explore applied AI and defence technology.
 
-## Projects
+## Featured work
+
+| Project | Highlights | Link |
+| --- | --- | --- |
+| **Cloud-Based Attendance System** | QR-based check-ins and real-time attendance updates | [Open project](https://thedavinder01.github.io/Cloud-Base-Attence-System/) |
+| **RustScan-Based Network Port Scanner** | Python and RustScan for authorized network audits | [Open project](https://thedavinder01.github.io/RUSTSCAN-BASED-NETWORK-PORT-SCANNER/) |
+| **Broadcast Network System** | Centralized messages and files. JavaScript, Node.js, MongoDB | [Discuss project](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact) |
+| **Fire Fighting Robot** | Arduino Mega, sensors, motors, and relay-controlled pump | [Discuss project](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact) |
+
+<details>
+<summary>Browse all 10 portfolio projects</summary>
+
+
 
 | Project | What it does | Link |
 | --- | --- | --- |
@@ -37,6 +51,8 @@ I work in cybersecurity and security operations while studying Computer Science 
 | Star-Delta Starter | Demonstrates star-delta switching to reduce starting current in a three-phase induction motor. | [Discuss project](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact) |
 | DOL Starter | Demonstrates direct-on-line motor starting, switching, and protection concepts. | [Discuss project](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact) |
 | Soldier Secure Communication System | Python project concept exploring protected information exchange for defence applications. | [Discuss project](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact) |
+
+</details>
 
 ## Other work
 
@@ -56,6 +72,10 @@ I work in cybersecurity and security operations while studying Computer Science 
 | AI and Python | Python, machine learning, deep learning, generative AI, OpenCV, NumPy, Pandas |
 | Embedded and IoT | C, Embedded C, Arduino, ESP32, sensors, IoT, VLSI, Verilog |
 | Web development | HTML5, CSS3, JavaScript, Node.js, MongoDB, Git, GitHub |
+
+## GitHub activity
+
+[Contribution calendar](https://github.com/thedavinder01#js-contribution-activity) · [Public repositories](https://github.com/thedavinder01?tab=repositories)
 
 ## Explore the portfolio
 
