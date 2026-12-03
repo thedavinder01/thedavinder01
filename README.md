@@ -1,160 +1,67 @@
-# 👋 Hi, I'm **Davinder Singh**
+<div align="center">
 
-### 🛡️ Cyber Security Analyst · CSE Student · Defence-Tech Enthusiast
+# Davinder Singh
 
-**Building secure systems · Exploring AI · Engineering with Embedded & IoT · Researching Defence Technology**
+**Cybersecurity Analyst at NOVEM CONTROLS · CSE Student at TIET**
 
-🇮🇳 Chandigarh / Patiala, India  
-🎓 **CSE Student @ TIET**  
-💼 **Cyber Security Analyst @ NOVEM CONTROLS**
+Security Operations · Software Development · Embedded Systems · Robotics
 
----
+Amloh, Fatehgarh Sahib, India · Open to opportunities
 
-## ⚡ About Me
+[**Portfolio**](https://myportfolio-gamma-orpin-47.vercel.app/) · [**Projects**](https://myportfolio-gamma-orpin-47.vercel.app/projects.html#projects) · [**Contact**](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact)
 
-- 🛡️ Working in **Cybersecurity & Security Operations**
-- 💻 CSE student focused on **Cybersecurity, AI and Software Engineering**
-- 🔐 Exploring **Threat Intelligence, Network Security, OSINT & Defensive Security**
-- 🤖 Building projects using **AI, Python, Arduino, Embedded Systems & IoT**
-- ⚙️ Interested in **Cyber + Embedded + Defence Technology**
-- 🚀 Building technology projects through **NOVEM CONTROLS**
-- 🧪 Exploring **Defence-Tech, Automation, Robotics & Secure Systems**
-- 📚 Continuously learning, researching and building real-world systems
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thedavinder01)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/davinder-singh-78123838b)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thedavinder039@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/918264857198)
+[![Instagram](https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/davinder_kainth06/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@thedavinder_01)
 
----
+</div>
 
-## 🌐 Connect With Me
+## About
 
-<p align="left">
+I work in cybersecurity and security operations while studying Computer Science and Engineering at TIET. My interests include network traffic analysis, threat intelligence, OSINT, and defensive monitoring. I also build web applications and embedded prototypes involving robotics, sensors, and automation, and explore applied AI and defence technology.
 
-<a href="https://github.com/thedavinder01">
-<img src="https://img.shields.io/badge/GitHub-thedavinder01-181717?style=for-the-badge&logo=github"/>
-</a>
+## Projects
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-Davinder%20Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+| Project | What it does | Link |
+| --- | --- | --- |
+| Cloud-Based Attendance System | Uses QR codes and real-time updates to streamline attendance tracking. | [Open project](https://thedavinder01.github.io/Cloud-Base-Attence-System/) |
+| RustScan-Based Network Port Scanner | Python and RustScan project for identifying open TCP ports during authorized network audits. | [Open project](https://thedavinder01.github.io/RUSTSCAN-BASED-NETWORK-PORT-SCANNER/) |
+| Broadcast Network System | Centralizes messages, notifications, file sharing, member management, and reports. Built with HTML, CSS, JavaScript, Node.js, and MongoDB. | [Discuss project](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact) |
+| RFID Attendance System | Uses Arduino and an RC522 reader to identify users, display attendance, and provide buzzer feedback. | [Discuss project](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact) |
+| AI Gesture Control Robot | Explores hand gestures as an interface for controlling a robot. | [Discuss project](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact) |
+| Fire Fighting Robot | Uses sensors, motors, and a relay-controlled water pump to demonstrate fire detection and response with an Arduino Mega. | [Discuss project](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact) |
+| Robotic Arm | Explores mechanical design and electronic control for moving and handling objects. | [Discuss project](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact) |
+| Star-Delta Starter | Demonstrates star-delta switching to reduce starting current in a three-phase induction motor. | [Discuss project](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact) |
+| DOL Starter | Demonstrates direct-on-line motor starting, switching, and protection concepts. | [Discuss project](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact) |
+| Soldier Secure Communication System | Python project concept exploring protected information exchange for defence applications. | [Discuss project](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact) |
 
-</p>
-
----
-
-## 🚀 What I Build
+## Other work
 
 | Project | Focus |
-|---|---|
-| 🛡️ **Cybersecurity Lab** | Network Security · Threat Intelligence · Defensive Security |
-| 📡 **Broadcast Network System** | Web-Based Messaging & File Broadcasting |
-| 🤖 **Fire Fighting Robot** | Arduino · Sensors · Automation · Robotics |
-| 📇 **RFID Attendance System** | RFID · Arduino · LCD · Attendance Automation |
-| 🚗 **Obstacle Avoiding Robot** | Arduino · Ultrasonic · Servo · Robotics |
-| 🌐 **NOVEM CONTROLS Network** | Members · Messaging · Notifications · Reports |
-| 🧠 **AI Cybersecurity Assistant** | AI · Security Analysis · Automation |
-| 📡 **IoT Monitoring Systems** | Sensors · Embedded Systems · Real-Time Monitoring |
+| --- | --- |
+| Cybersecurity Research & Security Lab | Network analysis, threat intelligence, OSINT, and defensive security monitoring |
+| NOVEM CONTROLS Network | Member management, broadcast messaging, notifications, analytics, and learning tools |
+| AI Cybersecurity Assistant | AI-assisted security analysis and automation |
+| IoT Monitoring Systems | Real-time monitoring with sensors and embedded controllers |
+| Obstacle Avoiding Robot | Arduino prototype with ultrasonic sensing and servo control |
 
----
+## Technical toolkit
 
-## 🧠 Tech Focus
+| Area | Tools and topics |
+| --- | --- |
+| Cybersecurity | Wireshark, Splunk, OpenCTI, Shodan, AbuseIPDB, OSINT, threat intelligence, network security |
+| AI and Python | Python, machine learning, deep learning, generative AI, OpenCV, NumPy, Pandas |
+| Embedded and IoT | C, Embedded C, Arduino, ESP32, sensors, IoT, VLSI, Verilog |
+| Web development | HTML5, CSS3, JavaScript, Node.js, MongoDB, Git, GitHub |
 
-### 🛡️ Cybersecurity
+## Explore the portfolio
 
-`Wireshark` · `Splunk` · `OpenCTI` · `Shodan` · `AbuseIPDB`  
-`OSINT` · `Threat Intelligence` · `Network Security` · `SOC`
-
-### 🤖 AI / Python
-
-`Python` · `AI / ML` · `Deep Learning` · `Generative AI`  
-`OpenCV` · `NumPy` · `Pandas`
-
-### ⚡ Embedded / IoT
-
-`C` · `Embedded C` · `Arduino` · `ESP32`  
-`Sensors` · `IoT` · `VLSI / Verilog`
-
-### 🌐 Development
-
-`HTML5` · `CSS3` · `JavaScript` · `Node.js`  
-`MongoDB` · `Git` · `GitHub`
-
----
-
-# 🔥 Featured Projects
-
-## 🛡️ Cybersecurity Research & Security Lab
-
-Network analysis, threat intelligence, OSINT, security monitoring and defensive-security experimentation.
-
-**Focus:**  
-`Network Security` · `Threat Intelligence` · `OSINT` · `Security Monitoring`
-
----
-
-## 📡 Broadcast Network System
-
-A web-based platform designed to send **messages and files across a centralized network interface**.
-
-**Stack:**  
-`HTML` · `CSS` · `JavaScript` · `Node.js` · `MongoDB`
-
-### Core Features
-
-- 📢 Broadcast Messaging
-- 📁 File Sharing
-- 👥 Member Management
-- 🔔 Notifications
-- 📊 Reports
-- 🔐 Authentication
-
----
-
-## 🏢 NOVEM CONTROLS Network
-
-Professional communication, administration and learning platform.
-
-### Platform Features
-
-- 👥 **Member Management**
-- 📢 **Broadcast Messaging**
-- 🔔 **Notifications**
-- 📊 **Reports & Analytics**
-- ⚙️ **Admin Dashboard**
-- 🔐 **Authentication & Security**
-- 📚 **Learning Hub**
-- 🧪 **Tests & Assessments**
-
----
-
-## 🤖 Fire Fighting Robot
-
-Arduino-based robotic system designed for fire detection and suppression.
-
-### Hardware
-
-- Arduino Mega
-- Ultrasonic Sensor
-- IR Sensors
-- Smoke Sensor
-- Servo Motor
-- DC Motors
-- Motor Driver
-- Water Pump
-- Relay Module
-- Bluetooth
-- Buzzer
-
-### System
-
-```text
-Sensors
-   ↓
-Arduino Mega
-   ↓
-Detection & Decision
-   ↓
-Robot Movement
-   ↓
-Fire Detection
-   ↓
-Water Pump
-   ↓
-Fire Suppression
+| | Pages |
+| --- | --- |
+| Profile | [Home](https://myportfolio-gamma-orpin-47.vercel.app/index.html) · [About](https://myportfolio-gamma-orpin-47.vercel.app/about.html) · [Skills](https://myportfolio-gamma-orpin-47.vercel.app/skills.html) |
+| Work | [Projects](https://myportfolio-gamma-orpin-47.vercel.app/projects.html) · [Services](https://myportfolio-gamma-orpin-47.vercel.app/services.html) · [Products](https://myportfolio-gamma-orpin-47.vercel.app/product.html) · [Gallery](https://myportfolio-gamma-orpin-47.vercel.app/gallery.html) |
+| Background | [Experience](https://myportfolio-gamma-orpin-47.vercel.app/experience.html) · [Internships](https://myportfolio-gamma-orpin-47.vercel.app/internships.html) · [Education](https://myportfolio-gamma-orpin-47.vercel.app/education.html) · [Certifications](https://myportfolio-gamma-orpin-47.vercel.app/certifications.html) · [Awards](https://myportfolio-gamma-orpin-47.vercel.app/achievements.html) |
+| Contact | [Contact form](https://myportfolio-gamma-orpin-47.vercel.app/contact.html#contact) · [GitHub](https://github.com/thedavinder01) · [LinkedIn](https://linkedin.com/in/davinder-singh-78123838b) · [Email](mailto:thedavinder039@gmail.com) · [WhatsApp](https://wa.me/918264857198) · [Instagram](https://instagram.com/davinder_kainth06/) · [YouTube](https://youtube.com/@thedavinder_01) |
